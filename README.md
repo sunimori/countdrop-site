@@ -14,6 +14,8 @@ assets/i18n.js         page copy in the 12 Sunimori languages (window.SITE_LANGS
 assets/screens/        current English in-game captures, resized for the web
 assets/video/          compressed, muted web version of the App Store preview
 assets/og-countdrop.jpg 1200×630 social sharing card built from current gameplay
+showcase/              the homepage design (home.js, home.css, cover, icon, fonts),
+                       mounted over the static index.html, which stays as the no-JS page
 CNAME                  the custom domain GitHub Pages serves this repo at
 ```
 
@@ -64,6 +66,17 @@ from `?lang=`, then from the visitor's own earlier pick (localStorage), otherwis
 English — never from the browser language. When you change English copy, change
 the `en` entry and the 11 translations in `i18n.js` too (a factual change to
 support or privacy applies to all 12), and bump the `?v=` on the script tags.
+
+`index.html` links `showcase/home.js` and `showcase/home.css` with a hash of
+their content (`?v=` + the first 10 hex digits of the file's SHA-256, taken with
+LF line endings), as the other Sunimori sites do in their builds: GitHub Pages
+lets browsers keep files for 10 minutes, and a new page must not run with an
+old cached script. After replacing either file, print the new values and put
+them in `index.html`:
+
+```bash
+python3 -c "import hashlib;[print(f, hashlib.sha256(open('showcase/'+f,'rb').read().replace(b'\r\n',b'\n')).hexdigest()[:10]) for f in ('home.js','home.css')]"
+```
 
 ## Why this shape
 
