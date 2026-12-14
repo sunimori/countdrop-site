@@ -8,83 +8,68 @@
   <meta name="description" content="Countdrop has no accounts, advertising, or third-party analytics. Learn how iCloud, Game Center, notifications, and App Store purchases are handled." data-i-attr="content:privacy.description">
   <meta name="theme-color" content="#08090d">
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/assets/site.css?v=20261214-3">
+  <link rel="stylesheet" href="/showcase/help.css?v=98dd9b872e">
   <script src="/assets/i18n.js?v=20261214-3" defer></script>
   <script src="/assets/site.js?v=20261214-3" defer></script>
+<script src="/showcase/help.js?v=5afbf751de" defer></script>
 </head>
-<body class="utility-body">
-  <div class="page-noise" aria-hidden="true"></div>
-  <header class="site-header is-scrolled" data-header>
-    <a class="brand" href="/" aria-label="Countdrop home" data-i-attr="aria-label:brand.home"><span class="brand-mark" aria-hidden="true"><i>3</i><b></b><em></em></span><span>Countdrop</span></a>
-    <nav class="main-nav" aria-label="Utility navigation" data-i-attr="aria-label:nav.utility"><a href="/" data-i="nav.home">Home</a><a href="/support/" data-i="nav.support">Support</a><a href="/privacy/" data-i="nav.privacy">Privacy</a></nav>
-    <div class="header-actions">
-      <div class="locale" hidden>
+
+<body class="dark" data-app="countdrop">
+<a class="skip" href="#main"><span data-help="skip">Skip to content</span></a>
+<svg class="sprite" aria-hidden="true">
+<symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+
+
+<symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></symbol>
+<symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+<symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M15 5a2 2 0 0 0-2-2H6a3 3 0 0 0-3 3v7a2 2 0 0 0 2 2"/></symbol>
+<symbol id="tick" viewBox="0 0 24 24"><path d="m4 13 5 5L20 6"/></symbol>
+<symbol id="up" viewBox="0 0 24 24"><path d="M12 21V3M5 10l7-7 7 7"/></symbol>
+
+<symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l4 2"/></symbol>
+<symbol id="index" viewBox="0 0 24 24"><path d="M8 6h13M8 12h13M8 18h13M3 6h.1M3 12h.1M3 18h.1"/></symbol>
+<symbol id="logo-lockup" viewBox="0 1 247.5 40.5"><g shape-rendering="geometricPrecision"><path fill="currentColor" fill-rule="evenodd" stroke="none" d="M18 20.5H0A18 18 0 0 1 18 2.5Z M19.5 22H37.5A18 18 0 0 1 19.5 40Z M0 31.75H18V40H0Z"/><path class="sun-ink" fill="#FFB938" fill-rule="evenodd" stroke="none" d="M19.5 2.5H37.5V10.75H19.5Z"/><g transform="translate(48 0)"><path fill="currentColor" fill-rule="evenodd" stroke="none" d="M16.7 16.15C14.88 14.78 12.35 14.04 9.38 14.04C4.1 14.04 0.33 16.98 0.33 21.55C0.33 25.89 3.19 28.1 8.62 29.59C12.19 30.57 13.09 31.46 13.09 32.95C13.09 34.63 11.55 35.67 9.14 35.67C7.5 35.67 6.03 35.08 4.8 34L1.9 38.35C3.72 39.72 6.25 40.46 9.22 40.46C14.5 40.46 18.27 37.52 18.27 32.95C18.27 28.61 15.41 26.4 9.98 24.91C6.41 23.93 5.51 23.04 5.51 21.55C5.51 19.87 7.05 18.83 9.46 18.83C11.1 18.83 12.57 19.42 13.8 20.5L16.7 16.15ZM24 14.5H29.2V29.55C29.2 33.28 31.23 35.56 34.63 35.56C38.34 35.56 40.8 32.83 40.8 28.96V14.5H46V40H40.95V37.02C39.27 39.2 36.7 40.46 33.52 40.46C27.7 40.46 24 36.58 24 30.12ZM52.5 40V14.5H57.55V17.48C59.23 15.3 61.8 14.04 64.98 14.04C70.8 14.04 74.5 17.92 74.5 24.38V40H69.3V24.95C69.3 21.22 67.27 18.94 63.87 18.94C60.16 18.94 57.7 21.67 57.7 25.54V40ZM81 14.5H86.2V40H81ZM93 40V14.5H98.2V15.47C99.57 14.73 101 14.4 102.6 14.4C105.48 14.4 107.93 15.54 109.6 17.43C111.27 15.54 113.72 14.4 116.6 14.4C121.9 14.4 126.2 18.7 126.2 24V40H121V24C121 21.57 119.03 19.6 116.6 19.6C114.17 19.6 112.2 21.57 112.2 24V40H107V24C107 21.57 105.03 19.6 102.6 19.6C100.17 19.6 98.2 21.57 98.2 24V40ZM163.5 40V14.5H168.7V15.75C170.37 14.68 172.39 14.1 174.5 14.1H176.4V19.3H174.5C171.3 19.3 168.7 21.9 168.7 25.1V40Z"/><circle cx="144.8" cy="27.25" r="11.85" stroke="currentColor" stroke-width="2.8" fill="none"/><g transform="translate(144.8 27.25)"><path fill="currentColor" fill-rule="evenodd" stroke="none" d="M-11.43 -2.91C-10.9 -6.91 -7.7 -10.24 -3.63 -11.08L-2.12 -8.88L-4.59 -6.23L-4.23 -4.44L-6.88 -3.11L-7.79 -1.07L-5.77 0.83L-4.18 0.48L-1.62 3.31L-2.35 5.78L-4.19 6.97L-4.07 8.76Q-6.49 8.35 -6.17 5.16L-8.04 3.12L-7.79 1.6L-10.19 -0.39ZM3.98 -10.87Q9.64 -9.13 11.49 -3.29L11.69 0.98L8.72 0.38L7.82 2.99L6.47 4.17L5.94 6.41L3.65 8.49L2.56 7.12L2.42 3.09L0.13 1.65L-0.61 -0.8L0.9 -3.76L4 -3.65L5.58 -2.6L7.02 -3.65L5.39 -4.85L2.27 -5.04L1.57 -6.41L4.64 -8.48Z"/></g><circle cx="83.6" cy="6.25" r="3.75" stroke="none" class="sun-ink" fill="#FFB938"/><path fill="currentColor" fill-rule="evenodd" stroke="none" d="M185.3 40V23.6H190.5V40Z"/><path class="sun-ink" fill="#FFB938" fill-rule="evenodd" stroke="none" d="M187.9 1.55L194.62 11.5H191.15L197.96 20.9H177.84L184.65 11.5H181.18Z"/></g></g></symbol></svg>
+
+<header id="top" class="compact">
+<div class="canvas"><div class="art"><img class="cover" width="1672" height="941" src="/showcase/cover.webp" alt=""></div></div>
+<div class="wrap bar">
+<a class="brand" href="https://sunimori.com/" aria-label="Sunimori"><svg aria-hidden="true"><use href="#logo-lockup"/></svg></a>
+<nav><a href="/" target="_blank" rel="noopener"><span data-help="home">Overview</span><svg aria-hidden="true"><use href="#out"/></svg></a><a href="/support/"><span data-help="support">Support</span></a><a href="/privacy/" aria-current="page"><span data-help="privacy">Privacy policy</span></a></nav>
+<div class="controls"><div class="locale" hidden>
         <button id="language" class="lang-button" type="button" aria-expanded="false" aria-controls="languages" aria-label="Language: English"><svg class="globe" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.6" ry="9.5"/><path d="M2.5 12h19"/></svg><span class="lang-code">EN</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
         <div id="languages" class="langs" role="group" aria-label="Language" dir="ltr"></div>
-      </div>
-      <a class="header-cta" href="https://apps.apple.com/app/id6799628531" target="_blank" rel="noopener"><span aria-hidden="true"></span> App Store</a>
-    </div>
-  </header>
+      </div></div>
+</div>
+<div class="hero wrap">
+<div class="identity"><img class="appIcon" width="256" height="256" src="/showcase/icon.webp" alt=""><b dir="ltr">Countdrop</b></div>
+<h1><span data-help="privacy">Privacy policy</span></h1><div class="date"><svg aria-hidden="true"><use href="#clock"/></svg><div class="updated" data-i="privacy.updated">Last updated: 5 September 2026</div></div>
+</div></header>
+<main class="wrap" id="main"><div class="layout policy">
+<aside class="toc"><h2><svg aria-hidden="true"><use href="#index"/></svg><span data-help="toc">On this page</span></h2><nav><a href="#part0"><small dir="ltr">01</small><span class="chapter" data-i="privacy.collectTitle">Information Countdrop collects</span></a><a href="#part1"><small dir="ltr">02</small><span class="chapter" data-i="privacy.storeTitle">Where your progress is kept</span></a><a href="#part2"><small dir="ltr">03</small><span class="chapter" data-i="privacy.buyTitle">App Store purchases</span></a><a href="#part3"><small dir="ltr">04</small><span class="chapter" data-i="privacy.gcTitle">Game Center</span></a><a href="#part4"><small dir="ltr">05</small><span class="chapter" data-i="privacy.notifTitle">Notifications</span></a><a href="#part5"><small dir="ltr">06</small><span class="chapter" data-i="privacy.kidsTitle">Children</span></a><a href="#part6"><small dir="ltr">07</small><span class="chapter" data-i="privacy.changesTitle">Changes</span></a></nav></aside>
+<article><div class="lead"><p data-i="privacy.lede">Countdrop has no accounts, advertising, or third-party analytics. We operate no gameplay server and do not build a profile of how you play.</p>
 
-  <main class="utility-main">
-    <section class="utility-hero reveal">
-      <div class="eyebrow"><span></span> <span data-i="privacy.eyebrow">Privacy policy</span></div>
-      <h1 data-i="privacy.h1">Your game is yours.</h1>
-      <p data-i="privacy.lede">Countdrop has no accounts, advertising, or third-party analytics. We operate no gameplay server and do not build a profile of how you play.</p>
-      <div class="updated" data-i="privacy.updated">Last updated: 5 September 2026</div>
-      <div class="updated lang-note" data-i="privacy.prevails" data-i-optional hidden></div>
-    </section>
-
-    <div class="legal-section reveal">
-      <h2 data-i="privacy.collectTitle">Information Countdrop collects</h2>
-      <p data-i-html="privacy.collectHtml"><strong>Countdrop does not collect personal information on a developer-operated server.</strong> The game contains no advertising SDK and no third-party analytics SDK. Your game activity is not sent to us.</p>
-    </div>
-
-    <div class="legal-section reveal">
-      <h2 data-i="privacy.storeTitle">Where your progress is kept</h2>
-      <p data-i="privacy.storeP1">Your scores, Daily Challenge history, streak, in-game currency, earned unlocks, and cosmetic selections are saved on your device. If you are signed in to iCloud, that progress is mirrored to your own iCloud key-value storage so another device can continue from it.</p>
+      <p class="lang-note" data-i="privacy.prevails" data-i-optional hidden></p></div>
+<section id="part0"><h2><small dir="ltr">01</small><span class="chapter" data-i="privacy.collectTitle">Information Countdrop collects</span></h2><p data-i-html="privacy.collectHtml"><strong>Countdrop does not collect personal information on a developer-operated server.</strong> The game contains no advertising SDK and no third-party analytics SDK. Your game activity is not sent to us.</p></section>
+<section id="part1"><h2><small dir="ltr">02</small><span class="chapter" data-i="privacy.storeTitle">Where your progress is kept</span></h2><p data-i="privacy.storeP1">Your scores, Daily Challenge history, streak, in-game currency, earned unlocks, and cosmetic selections are saved on your device. If you are signed in to iCloud, that progress is mirrored to your own iCloud key-value storage so another device can continue from it.</p>
       <p data-i="privacy.storeP2">The iCloud copy is associated with your Apple Account and does not pass through a server operated by us. We cannot access or delete it. Sound and haptic preferences remain only on the device.</p>
-      <p data-i="privacy.storeP3">Deleting Countdrop removes the local copy. If iCloud sync was active, the iCloud copy can restore progress after reinstalling. If you do not use iCloud, deleting the app removes the only copy.</p>
-    </div>
-
-    <div class="legal-section reveal">
-      <h2 data-i="privacy.buyTitle">App Store purchases</h2>
-      <p data-i-html="privacy.buyP1Html">Countdrop offers optional, non-consumable cosmetic purchases. Payments, purchase history, refunds, and your payment information are handled by Apple through the App Store under <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple’s Privacy Policy</a>.</p>
+      <p data-i="privacy.storeP3">Deleting Countdrop removes the local copy. If iCloud sync was active, the iCloud copy can restore progress after reinstalling. If you do not use iCloud, deleting the app removes the only copy.</p></section>
+<section id="part2"><h2><small dir="ltr">03</small><span class="chapter" data-i="privacy.buyTitle">App Store purchases</span></h2><p data-i-html="privacy.buyP1Html">Countdrop offers optional, non-consumable cosmetic purchases. Payments, purchase history, refunds, and your payment information are handled by Apple through the App Store under <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple’s Privacy Policy</a>.</p>
       <p data-i="privacy.buyP2">The app uses StoreKit on your device to request product information and confirm whether the Apple Account has a current verified entitlement. We do not receive your card details, and we do not copy App Store receipts to a developer-operated server.</p>
-      <p data-i="privacy.buyP3">Cosmetic selections may be included in your iCloud game save, but a selection alone never proves ownership. StoreKit verifies paid access again when the app launches or when you restore purchased items.</p>
-    </div>
+      <p data-i="privacy.buyP3">Cosmetic selections may be included in your iCloud game save, but a selection alone never proves ownership. StoreKit verifies paid access again when the app launches or when you restore purchased items.</p></section>
+<section id="part3"><h2><small dir="ltr">04</small><span class="chapter" data-i="privacy.gcTitle">Game Center</span></h2><p data-i="privacy.gcP">If you choose to use Game Center, Countdrop submits scores and achievement progress to Apple’s Game Center service. Game Center can also provide a display name and profile image for features you choose to use inside the app. This data is handled by Apple; it is not sent to a server operated by us. Countdrop remains playable without Game Center.</p></section>
+<section id="part4"><h2><small dir="ltr">05</small><span class="chapter" data-i="privacy.notifTitle">Notifications</span></h2><p data-i="privacy.notifP">If allowed, Countdrop schedules a Daily Challenge reminder locally on your device. No push notification token is collected by us, and no Countdrop server sends the reminder.</p></section>
+<section id="part5"><h2><small dir="ltr">06</small><span class="chapter" data-i="privacy.kidsTitle">Children</span></h2><p data-i="privacy.kidsP">Countdrop is suitable for all ages and does not knowingly collect personal information from anyone, including children under 13.</p></section>
+<section id="part6"><h2><small dir="ltr">07</small><span class="chapter" data-i="privacy.changesTitle">Changes</span></h2><p data-i="privacy.changesP">If this policy changes, the revised policy will be posted at this address with a new update date.</p>
 
-    <div class="legal-section reveal">
-      <h2 data-i="privacy.gcTitle">Game Center</h2>
-      <p data-i="privacy.gcP">If you choose to use Game Center, Countdrop submits scores and achievement progress to Apple’s Game Center service. Game Center can also provide a display name and profile image for features you choose to use inside the app. This data is handled by Apple; it is not sent to a server operated by us. Countdrop remains playable without Game Center.</p>
-    </div>
 
-    <div class="legal-section reveal">
-      <h2 data-i="privacy.notifTitle">Notifications</h2>
-      <p data-i="privacy.notifP">If allowed, Countdrop schedules a Daily Challenge reminder locally on your device. No push notification token is collected by us, and no Countdrop server sends the reminder.</p>
-    </div>
 
-    <div class="legal-section reveal">
-      <h2 data-i="privacy.kidsTitle">Children</h2>
-      <p data-i="privacy.kidsP">Countdrop is suitable for all ages and does not knowingly collect personal information from anyone, including children under 13.</p>
-    </div>
-
-    <div class="legal-section reveal">
-      <h2 data-i="privacy.changesTitle">Changes</h2>
-      <p data-i="privacy.changesP">If this policy changes, the revised policy will be posted at this address with a new update date.</p>
-    </div>
-
-    <section class="utility-callout legal-section reveal">
       <p><strong data-i="privacy.qTitle">Questions about privacy?</strong><br><span data-i="privacy.qText">We are happy to clarify how any part of Countdrop works.</span></p>
-      <a href="/support/#contact" data-i="privacy.contactUs">Contact us</a>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <a class="brand footer-brand" href="/" aria-label="Countdrop home" data-i-attr="aria-label:brand.home"><span class="brand-mark" aria-hidden="true"><i>3</i><b></b><em></em></span><span>Countdrop</span></a>
-    <p data-i="footer.tagline">Drop. Match. Cascade.</p>
-    <nav aria-label="Footer navigation" data-i-attr="aria-label:nav.footer"><a href="/" data-i="nav.home">Home</a><a href="/support/" data-i="nav.support">Support</a><a href="/support/#contact" data-i="nav.contact">Contact</a></nav>
-        <small>© <span data-year>2026</span> Sunimori. <span data-i="footer.rights">All rights reserved.</span></small>
-  </footer>
-</body>
-</html>
+      <a href="/support/#contact" data-i="privacy.contactUs">Contact us</a></section>
+<div class="end" id="contact"><svg aria-hidden="true"><use href="#mail"/></svg><div class="email"><a dir="ltr" href="mailto:support@sunimori.com?subject=Countdrop%20Privacy">support@sunimori.com</a>
+<button class="copy" type="button" data-help-label="copy" aria-label="Copy email address"><svg aria-hidden="true"><use href="#copy"/></svg></button>
+<span role="status"></span></div></div>
+</article></div></main>
+<footer class="wrap"><div dir="ltr">© 2026 Sunimori</div>
+<nav><a href="/support/"><span data-help="support">Support</span></a><a href="/privacy/" aria-current="page"><span data-help="privacy">Privacy policy</span></a><a href="https://apps.apple.com/app/id6799628531" target="_blank" rel="noopener">App Store<svg aria-hidden="true"><use href="#out"/></svg></a></nav>
+<a href="#top" data-help-label="top" aria-label="Back to top"><svg aria-hidden="true"><use href="#up"/></svg></a></footer>
+</body></html>

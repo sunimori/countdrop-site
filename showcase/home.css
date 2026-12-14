@@ -37,7 +37,7 @@ h1,h2,p{margin:0}
 header,footer,.links,.utilities,.base,.switcher,.ctas,.tools,.step-controls,.modal-top,.release>.wrap,footer>div{display:flex;align-items:center}
 header{justify-content:space-between;height:clamp(80px,12svh,122px);position:relative;z-index:3;flex:none;font-size:14px;font-weight:650}
 .brand{display:flex}
-.brand svg{height:auto;width:clamp(128px,11.5vw,184px);aspect-ratio:235.9/40}
+.brand svg{height:auto;width:clamp(128px,11.5vw,184px);width:round(nearest,clamp(128px,11.5vw,184px),1px);aspect-ratio:165/27;shape-rendering:geometricPrecision}
 .links{position:absolute;left:50%;transform:translateX(-50%);gap:clamp(26px,3vw,65px)}
 .links a{opacity:.86;position:relative;padding:10px 0}
 .links .here,.links a:hover{opacity:1;color:var(--accent)}
