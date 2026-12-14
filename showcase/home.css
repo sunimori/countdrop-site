@@ -57,12 +57,15 @@ body:not(.light) header{filter:drop-shadow(0 1px 4px #010402c7)}
 .kicker{display:flex;align-items:center;gap:16px;font:650 clamp(11px,1vw,15px)/1.5 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--accent)}
 .kicker i{height:1px;width:42px;background:linear-gradient(90deg,transparent,currentColor);position:relative}
 .kicker i:after{content:"";background:currentColor;width:6px;height:6px;position:absolute;top:-2.5px;right:0;transform:rotate(45deg)}
-h1{font:400 min(10vw,17svh,193px)/1.08 var(--display);letter-spacing:-.038em;margin:.135em 0 .17em -.025em;width:fit-content;white-space:nowrap}
+/* Gradient titles are painted only inside their box, and negative letter-spacing ends the box before the last
+   letter's right edge. Right padding gives the paint room; the negative right margin keeps the layout. The left
+   edge stays put: moving it shifts the filtered title by a pixel. Centred (mobile) titles pad both sides. */
+h1{font:400 min(10vw,17svh,193px)/1.08 var(--display);letter-spacing:-.038em;margin:.135em -.1em .17em -.025em;padding-right:.1em;width:fit-content;white-space:nowrap}
 body:not(.light):not([data-id=countdrop]) h1{color:transparent;background:linear-gradient(172deg,#fffef8 18%,#ffefd1 62%,#d9b984);background-clip:text;filter:drop-shadow(0 4px 22px #1208044a)}
 [data-id=lamplatch] h1{font-size:min(8.8vw,15svh,163px);letter-spacing:-.043em}
 h1 em{font-size:.82em;font-weight:400;color:var(--accent)}
 [data-id=kintsugi] h1{letter-spacing:.015em}
-[data-id=countdrop] h1,[data-id=lumipom] h1{font-size:min(7.7vw,13svh,149px);font-weight:700;letter-spacing:-.083em;margin:.235em 0 .29em -.04em}
+[data-id=countdrop] h1,[data-id=lumipom] h1{font-size:min(7.7vw,13svh,149px);font-weight:700;letter-spacing:-.083em;margin:.235em -.1em .29em -.04em}
 [data-id=lumipom] h1{font-weight:800;letter-spacing:-.07em;color:#d64265;text-shadow:0 .038em #fff,0 .066em #ffc9a7,0 .12em .22em #d46c4a29}
 [data-id=countdrop] h1{color:transparent;background:linear-gradient(107deg,#fff 25%,#e6daff 60%,#99d4ff);background-clip:text}
 [data-id=kotobaia] h1{font-style:italic;letter-spacing:-.02em}
@@ -288,7 +291,7 @@ video{max-height:calc(90svh - 115px);margin:auto;border-radius:14px;background:#
  .copy .kicker,.ctas,.availability{justify-content:center}
  .copy .kicker i{display:none}
  .copy .kicker:before,.copy .kicker:after{content:"";width:24px;height:1px;background:currentColor;opacity:.7}
- h1,[data-id] h1{font-size:clamp(64px,18vw,116px);margin:10px auto 15px}
+ h1,[data-id] h1{font-size:clamp(64px,18vw,116px);margin:10px auto 15px;padding-left:.1em}
  [data-id=lamplatch] h1{font-size:min(16.5vw,95px)}
  [data-id=countdrop] h1,[data-id=lumipom] h1{font-size:min(15.2vw,98px);margin:16px auto 20px}
  .pitch,:lang(en) .pitch{font-size:clamp(14px,2.6vw,18px);line-height:1.8;letter-spacing:0}
