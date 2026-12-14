@@ -32,6 +32,8 @@ img,video{display:block;max-width:100%}
 h1,h2,p{margin:0}
 .flip{transform:rotate(180deg)}
 .symbols{position:absolute;height:0;width:0}
+/* The logo is colored by class, not a style attribute: product pages forbid inline styles (CSP). */
+.sun-ink{fill:var(--logo-sun,#ffb938)}
 .wrap{width:min(calc(100% - var(--edge) * 2),1620px);margin-inline:auto}
 .hero{height:max(100svh,640px);max-height:max(1100px,75vw);position:relative;display:flex;isolation:isolate;flex-direction:column;overflow:hidden}
 header,footer,.links,.utilities,.base,.switcher,.ctas,.tools,.step-controls,.modal-top,.release>.wrap,footer>div{display:flex;align-items:center}
