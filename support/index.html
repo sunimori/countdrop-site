@@ -4,84 +4,91 @@
   <meta charset="utf-8">
   <meta name="robots" content="noindex, nofollow">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Countdrop — Support</title>
-  <meta name="description" content="Help with Countdrop gameplay, Daily Challenge, Game Center, iCloud progress, purchases, and restoring purchased items.">
+  <title data-i="support.title">Countdrop — Support</title>
+  <meta name="description" content="Help with Countdrop gameplay, Daily Challenge, Game Center, iCloud progress, purchases, and restoring purchased items." data-i-attr="content:support.description">
   <meta name="theme-color" content="#08090d">
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/assets/site.css?v=20260905-2">
-  <script src="/assets/site.js?v=20260905-2" defer></script>
+  <link rel="stylesheet" href="/assets/site.css?v=20261214-3">
+  <script src="/assets/i18n.js?v=20261214-3" defer></script>
+  <script src="/assets/site.js?v=20261214-3" defer></script>
 </head>
 <body class="utility-body">
   <div class="page-noise" aria-hidden="true"></div>
   <header class="site-header is-scrolled" data-header>
-    <a class="brand" href="/" aria-label="Countdrop home"><span class="brand-mark" aria-hidden="true"><i>3</i><b></b><em></em></span><span>Countdrop</span></a>
-    <nav class="main-nav" aria-label="Utility navigation"><a href="/">Home</a><a href="/support/">Support</a><a href="/privacy/">Privacy</a></nav>
-    <a class="header-cta" href="https://apps.apple.com/app/id6799628531" target="_blank" rel="noopener"><span aria-hidden="true"></span> App Store</a>
+    <a class="brand" href="/" aria-label="Countdrop home" data-i-attr="aria-label:brand.home"><span class="brand-mark" aria-hidden="true"><i>3</i><b></b><em></em></span><span>Countdrop</span></a>
+    <nav class="main-nav" aria-label="Utility navigation" data-i-attr="aria-label:nav.utility"><a href="/" data-i="nav.home">Home</a><a href="/support/" data-i="nav.support">Support</a><a href="/privacy/" data-i="nav.privacy">Privacy</a></nav>
+    <div class="header-actions">
+      <div class="locale" hidden>
+        <button id="language" class="lang-button" type="button" aria-expanded="false" aria-controls="languages" aria-label="Language: English"><svg class="globe" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.6" ry="9.5"/><path d="M2.5 12h19"/></svg><span class="lang-code">EN</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div id="languages" class="langs" role="group" aria-label="Language" dir="ltr"></div>
+      </div>
+      <a class="header-cta" href="https://apps.apple.com/app/id6799628531" target="_blank" rel="noopener"><span aria-hidden="true"></span> App Store</a>
+    </div>
   </header>
 
   <main class="utility-main">
     <section class="utility-hero reveal">
-      <div class="eyebrow"><span></span> Player support</div>
-      <h1>How can we help?</h1>
-      <p>Quick answers for gameplay, Daily Challenge, your progress, and optional cosmetic purchases.</p>
+      <div class="eyebrow"><span></span> <span data-i="support.eyebrow">Player support</span></div>
+      <h1 data-i="support.h1">How can we help?</h1>
+      <p data-i="support.lede">Quick answers for gameplay, Daily Challenge, your progress, and optional cosmetic purchases.</p>
     </section>
 
     <div class="utility-content">
       <section class="utility-callout reveal" id="contact">
-        <p><strong>Questions, bugs, or ideas?</strong><br>Every message is read by the person who made the game.<br><a class="contact-address" href="mailto:support@countdrop.com">support@countdrop.com</a></p>
-        <button class="contact-copy" type="button" data-copy-email="support@countdrop.com" aria-live="polite">Copy email address</button>
+        <p><strong data-i="support.contactTitle">Questions, bugs, or ideas?</strong><br><span data-i="support.contactText">Every message is read by the person who made the game.</span><br><a class="contact-address" href="mailto:support@countdrop.com">support@countdrop.com</a></p>
+        <button class="contact-copy" type="button" data-copy-email="support@countdrop.com" aria-live="polite" data-i="support.copy">Copy email address</button>
       </section>
 
       <section class="utility-card reveal">
-        <h2>How the game works</h2>
-        <p>A tile clears when its number equals how many tiles sit in its row or column run. Clearing a tile cracks open adjacent gray tiles, revealing new numbers that may clear in turn—that is where chains come from.</p>
-        <p>In standard play, every six drops a new row pushes up from the bottom. Let it reach the top and the run ends. Some Daily Challenge modifiers can change that rhythm.</p>
+        <h2 data-i="support.howTitle">How the game works</h2>
+        <p data-i="support.howP1">A tile clears when its number equals how many tiles sit in its row or column run. Clearing a tile cracks open adjacent gray tiles, revealing new numbers that may clear in turn—that is where chains come from.</p>
+        <p data-i="support.howP2">In standard play, every six drops a new row pushes up from the bottom. Let it reach the top and the run ends. Some Daily Challenge modifiers can change that rhythm.</p>
       </section>
 
       <section class="utility-card reveal">
-        <h2>Daily Challenge</h2>
-        <h3>Why can’t I replay today’s challenge?</h3>
-        <p>Every player gets the same board and one attempt, which keeps scores comparable. A new board arrives at 00:00 UTC. Endless mode can be played as often as you like.</p>
-        <h3>I closed the app during a Daily Challenge.</h3>
-        <p>Reopen Countdrop and the board will be exactly where you left it. Progress is saved after every drop.</p>
-        <h3>My streak survived a day I missed.</h3>
-        <p>You had a Streak Freeze banked. You earn one for every five days of streak, can hold up to two, and they are spent automatically on a missed day.</p>
+        <h2 data-i="dailyChallenge">Daily Challenge</h2>
+        <h3 data-i="support.dailyQ1">Why can’t I replay today’s challenge?</h3>
+        <p data-i="support.dailyA1">Every player gets the same board and one attempt, which keeps scores comparable. A new board arrives at 00:00 UTC. Endless mode can be played as often as you like.</p>
+        <h3 data-i="support.dailyQ2">I closed the app during a Daily Challenge.</h3>
+        <p data-i="support.dailyA2">Reopen Countdrop and the board will be exactly where you left it. Progress is saved after every drop.</p>
+        <h3 data-i="support.dailyQ3">My streak survived a day I missed.</h3>
+        <p data-i="support.dailyA3">You had a Streak Freeze banked. You earn one for every five days of streak, can hold up to two, and they are spent automatically on a missed day.</p>
       </section>
 
       <section class="utility-card reveal">
-        <h2>Purchases and cosmetic themes</h2>
-        <h3>Are paid themes required?</h3>
-        <p>No. Countdrop is free to play without ads. Premium worlds and the Developer Supporter Pack are optional, one-time cosmetic purchases. They never improve scores, add tools, or give an advantage in Daily Challenge.</p>
-        <h3>How do I restore purchased items?</h3>
-        <p>Open <strong>Shop</strong>, scroll to the Developer Supporter Pack at the bottom, then tap <strong>Restore Purchased Items</strong>. Use the same Apple Account that made the purchase. The App Store may ask you to sign in.</p>
-        <h3>What is included in the Supporter Pack?</h3>
-        <p>The pack permanently unlocks the Midnight Cat theme, Midnight Cat avatar frame, and Supporter badge for the purchasing Apple Account.</p>
-        <h3>I was charged, but the item still looks locked.</h3>
-        <p>Wait a moment, reopen the Shop, and use Restore Purchased Items. If it remains locked, include your iOS version and device model when you <a href="#contact">contact support</a>. Do not email purchase receipts containing personal information unless Apple Support asks you to.</p>
+        <h2 data-i="support.buyTitle">Purchases and cosmetic themes</h2>
+        <h3 data-i="support.buyQ1">Are paid themes required?</h3>
+        <p data-i="support.buyA1">No. Countdrop is free to play without ads. Premium worlds and the Developer Supporter Pack are optional, one-time cosmetic purchases. They never improve scores, add tools, or give an advantage in Daily Challenge.</p>
+        <h3 data-i="support.buyQ2">How do I restore purchased items?</h3>
+        <p data-i-html="support.buyA2Html">Open <strong>Shop</strong>, scroll to the Developer Supporter Pack at the bottom, then tap <strong>Restore Purchased Items</strong>. Use the same Apple Account that made the purchase. The App Store may ask you to sign in.</p>
+        <h3 data-i="support.buyQ3">What is included in the Supporter Pack?</h3>
+        <p data-i="support.buyA3">The pack permanently unlocks the Midnight Cat theme, Midnight Cat avatar frame, and Supporter badge for the purchasing Apple Account.</p>
+        <h3 data-i="support.buyQ4">I was charged, but the item still looks locked.</h3>
+        <p data-i-html="support.buyA4Html">Wait a moment, reopen the Shop, and use Restore Purchased Items. If it remains locked, include your iOS version and device model when you <a href="#contact">contact support</a>. Do not email purchase receipts containing personal information unless Apple Support asks you to.</p>
       </section>
 
       <section class="utility-card reveal">
-        <h2>Game Center and reminders</h2>
-        <h3>Leaderboards are empty or won’t load.</h3>
-        <p>Leaderboards come from Game Center. Open iOS Settings → Game Center and confirm you are signed in. Countdrop remains fully playable without Game Center.</p>
-        <h3>I’m not receiving the daily reminder.</h3>
-        <p>Turn the reminder on in Countdrop’s settings, then confirm notifications are allowed for Countdrop in the iOS Settings app.</p>
+        <h2 data-i="support.gcTitle">Game Center and reminders</h2>
+        <h3 data-i="support.gcQ1">Leaderboards are empty or won’t load.</h3>
+        <p data-i="support.gcA1">Leaderboards come from Game Center. Open iOS Settings → Game Center and confirm you are signed in. Countdrop remains fully playable without Game Center.</p>
+        <h3 data-i="support.gcQ2">I’m not receiving the daily reminder.</h3>
+        <p data-i="support.gcA2">Turn the reminder on in Countdrop’s settings, then confirm notifications are allowed for Countdrop in the iOS Settings app.</p>
       </section>
 
       <section class="utility-card reveal">
-        <h2>Restoring game progress</h2>
-        <p>Gameplay progress is mirrored to your own iCloud. On a new phone, sign in with the same Apple Account, make sure iCloud is enabled, and open Countdrop. The game’s Settings screen shows whether iCloud sync is on.</p>
-        <p>There is no Countdrop account and no Countdrop server involved. If you play on two devices, the save with more progress is kept as a whole. Without iCloud, progress remains only on that device.</p>
-        <p>Real-money purchase ownership is handled separately by the App Store. Use Restore Purchased Items in the Shop after reinstalling if needed.</p>
+        <h2 data-i="support.restoreTitle">Restoring game progress</h2>
+        <p data-i="support.restoreP1">Gameplay progress is mirrored to your own iCloud. On a new phone, sign in with the same Apple Account, make sure iCloud is enabled, and open Countdrop. The game’s Settings screen shows whether iCloud sync is on.</p>
+        <p data-i="support.restoreP2">There is no Countdrop account and no Countdrop server involved. If you play on two devices, the save with more progress is kept as a whole. Without iCloud, progress remains only on that device.</p>
+        <p data-i="support.restoreP3">Real-money purchase ownership is handled separately by the App Store. Use Restore Purchased Items in the Shop after reinstalling if needed.</p>
       </section>
     </div>
   </main>
 
   <footer class="site-footer">
-    <a class="brand footer-brand" href="/" aria-label="Countdrop home"><span class="brand-mark" aria-hidden="true"><i>3</i><b></b><em></em></span><span>Countdrop</span></a>
-    <p>Drop. Match. Cascade.</p>
-    <nav aria-label="Footer navigation"><a href="/">Home</a><a href="/privacy/">Privacy</a><a href="#contact">Contact</a></nav>
-        <small>© <span data-year>2026</span> Sunimori. All rights reserved.</small>
+    <a class="brand footer-brand" href="/" aria-label="Countdrop home" data-i-attr="aria-label:brand.home"><span class="brand-mark" aria-hidden="true"><i>3</i><b></b><em></em></span><span>Countdrop</span></a>
+    <p data-i="footer.tagline">Drop. Match. Cascade.</p>
+    <nav aria-label="Footer navigation" data-i-attr="aria-label:nav.footer"><a href="/" data-i="nav.home">Home</a><a href="/privacy/" data-i="nav.privacy">Privacy</a><a href="#contact" data-i="nav.contact">Contact</a></nav>
+        <small>© <span data-year>2026</span> Sunimori. <span data-i="footer.rights">All rights reserved.</span></small>
   </footer>
 </body>
 </html>

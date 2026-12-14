@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Countdrop — Drop. Match. Cascade.</title>
-  <meta name="description" content="Countdrop is a tactile number puzzle for iPhone. Drop a tile, match its count, and set off satisfying chain reactions across Daily, Levels, Endless, and Zen modes.">
+  <title data-i="home.title">Countdrop — Drop. Match. Cascade.</title>
+  <meta name="description" content="Countdrop is a tactile number puzzle for iPhone. Drop a tile, match its count, and set off satisfying chain reactions across Daily, Levels, Endless, and Zen modes." data-i-attr="content:home.description">
   <meta name="theme-color" content="#08090d">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Countdrop — Drop. Match. Cascade.">
@@ -15,91 +15,98 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://countdrop.com/">
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/assets/site.css?v=20260905-2">
-  <script src="/assets/site.js?v=20260905-2" defer></script>
+  <link rel="stylesheet" href="/assets/site.css?v=20261214-3">
+  <script src="/assets/i18n.js?v=20261214-3" defer></script>
+  <script src="/assets/site.js?v=20261214-3" defer></script>
 </head>
 <body>
   <div class="page-noise" aria-hidden="true"></div>
   <header class="site-header" data-header>
-    <a class="brand" href="/" aria-label="Countdrop home">
+    <a class="brand" href="/" aria-label="Countdrop home" data-i-attr="aria-label:brand.home">
       <span class="brand-mark" aria-hidden="true"><i>3</i><b></b><em></em></span>
       <span>Countdrop</span>
     </a>
-    <nav class="main-nav" aria-label="Main navigation">
-      <a href="#play">How it plays</a>
-      <a href="#worlds">Themes</a>
-      <a href="#modes">Modes</a>
+    <nav class="main-nav" aria-label="Main navigation" data-i-attr="aria-label:nav.main">
+      <a href="#play" data-i="nav.play">How it plays</a>
+      <a href="#worlds" data-i="nav.themes">Themes</a>
+      <a href="#modes" data-i="nav.modes">Modes</a>
     </nav>
-    <a class="header-cta" href="https://apps.apple.com/app/id6799628531" target="_blank" rel="noopener"><span aria-hidden="true"></span> Download</a>
+    <div class="header-actions">
+      <div class="locale" hidden>
+        <button id="language" class="lang-button" type="button" aria-expanded="false" aria-controls="languages" aria-label="Language: English"><svg class="globe" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.6" ry="9.5"/><path d="M2.5 12h19"/></svg><span class="lang-code">EN</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div id="languages" class="langs" role="group" aria-label="Language" dir="ltr"></div>
+      </div>
+      <a class="header-cta" href="https://apps.apple.com/app/id6799628531" target="_blank" rel="noopener"><span aria-hidden="true"></span> <span data-i="cta.download">Download</span></a>
+    </div>
   </header>
 
   <main>
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-copy reveal">
-        <div class="eyebrow"><span></span> A one-thumb number puzzle</div>
-        <h1 id="hero-title">One drop.<br><span>A whole board</span><br>comes alive.</h1>
-        <p class="hero-lede">Drop a tile. When its number matches the connected count, the pieces vanish—and one clean move can unfold into a spectacular cascade.</p>
+        <div class="eyebrow"><span></span> <span data-i="hero.eyebrow">A one-thumb number puzzle</span></div>
+        <h1 id="hero-title" data-i-html="hero.titleHtml">One drop.<br><span>A whole board</span><br>comes alive.</h1>
+        <p class="hero-lede" data-i="hero.lede">Drop a tile. When its number matches the connected count, the pieces vanish—and one clean move can unfold into a spectacular cascade.</p>
         <div class="hero-actions">
           <a class="app-store-button" href="https://apps.apple.com/app/id6799628531" target="_blank" rel="noopener">
-            <span class="apple" aria-hidden="true"></span><span><small>Download on the</small><strong>App Store</strong></span>
+            <span class="apple" aria-hidden="true"></span><span><small data-i="badge.small">Download on the</small><strong data-i="badge.big">App Store</strong></span>
           </a>
-          <a class="text-link" href="#play">See how it works <span aria-hidden="true">↘</span></a>
+          <a class="text-link" href="#play"><span data-i="hero.how">See how it works</span> <span class="arrow" aria-hidden="true">↘</span></a>
         </div>
-        <div class="trust-row" aria-label="Product highlights"><span>No ads</span><span>Play offline</span><span>Cosmetics only</span></div>
+        <div class="trust-row" aria-label="Product highlights" data-i-attr="aria-label:hero.highlights"><span data-i="trust.ads">No ads</span><span data-i="trust.offline">Play offline</span><span data-i="trust.cosmetic">Cosmetics only</span></div>
       </div>
 
-      <div class="hero-visual reveal" aria-label="Countdrop game themes" data-delay="1">
+      <div class="hero-visual reveal" aria-label="Countdrop game themes" data-i-attr="aria-label:hero.visual" data-delay="1">
         <div class="hero-orbit orbit-one" aria-hidden="true"></div>
         <div class="hero-orbit orbit-two" aria-hidden="true"></div>
-        <figure class="phone phone-left"><img src="/assets/screens/midnight-cat.jpg" alt="Midnight Cat theme with a black cat under moonlight" width="720" height="1566" decoding="async"></figure>
+        <figure class="phone phone-left"><img src="/assets/screens/midnight-cat.jpg" alt="Midnight Cat theme with a black cat under moonlight" data-i-attr="alt:hero.altMidnight" width="720" height="1566" decoding="async"></figure>
         <figure class="phone phone-main">
-          <img src="/assets/screens/genesis-beam.jpg" alt="Genesis theme with a luminous crystal beam" width="720" height="1566" decoding="async" fetchpriority="high">
-          <figcaption><span>Genesis</span><b>Reactive worlds</b></figcaption>
+          <img src="/assets/screens/genesis-beam.jpg" alt="Genesis theme with a luminous crystal beam" data-i-attr="alt:hero.altGenesis" width="720" height="1566" decoding="async" fetchpriority="high">
+          <figcaption><span>Genesis</span><b data-i="hero.reactive">Reactive worlds</b></figcaption>
         </figure>
-        <figure class="phone phone-right"><img src="/assets/screens/magma-fireball.jpg" alt="Magma theme with a dramatic fireball effect" width="720" height="1566" decoding="async"></figure>
-        <span class="visual-label label-one">Chain ×8</span><span class="visual-label label-two">Living themes</span>
+        <figure class="phone phone-right"><img src="/assets/screens/magma-fireball.jpg" alt="Magma theme with a dramatic fireball effect" data-i-attr="alt:hero.altMagma" width="720" height="1566" decoding="async"></figure>
+        <span class="visual-label label-one" data-i="hero.chain">Chain ×8</span><span class="visual-label label-two" data-i="hero.living">Living themes</span>
       </div>
     </section>
 
-    <section class="ticker" aria-label="Countdrop highlights"><div><span>Drop</span><i>◆</i><span>Match</span><i>◆</i><span>Clear</span><i>◆</i><span>Cascade</span><i>◆</i><span>Repeat</span><i>◆</i><span>Drop</span><i>◆</i><span>Match</span></div></section>
+    <section class="ticker" aria-label="Countdrop highlights" data-i-attr="aria-label:ticker.label"><div><span data-i="ticker.drop">Drop</span><i>◆</i><span data-i="ticker.match">Match</span><i>◆</i><span data-i="ticker.clear">Clear</span><i>◆</i><span data-i="ticker.cascade">Cascade</span><i>◆</i><span data-i="ticker.repeat">Repeat</span><i>◆</i><span data-i="ticker.drop">Drop</span><i>◆</i><span data-i="ticker.match">Match</span></div></section>
 
     <section class="rule-section section-shell" id="play" aria-labelledby="rule-title">
       <div class="section-heading reveal">
-        <div class="eyebrow"><span></span> The rule</div>
-        <h2 id="rule-title">Small enough to learn<br>in one move.</h2>
-        <p>Deep enough to keep revealing new possibilities.</p>
+        <div class="eyebrow"><span></span> <span data-i="rule.eyebrow">The rule</span></div>
+        <h2 id="rule-title" data-i-html="rule.titleHtml">Small enough to learn<br>in one move.</h2>
+        <p data-i="rule.sub">Deep enough to keep revealing new possibilities.</p>
       </div>
       <div class="rule-journey">
         <article class="rule-step reveal">
-          <div class="step-meta"><b>01</b><span>Aim</span></div>
+          <div class="step-meta"><b>01</b><span data-i="rule.aim">Aim</span></div>
           <div class="mini-board aim-board" aria-hidden="true"><div class="mini-column"><i></i><i></i><i></i><i></i></div><div class="falling-tile">5</div></div>
-          <h3>Choose the column</h3><p>Read the board, then guide the next number exactly where it matters.</p>
+          <h3 data-i="rule.aimTitle">Choose the column</h3><p data-i="rule.aimText">Read the board, then guide the next number exactly where it matters.</p>
         </article>
         <article class="rule-step reveal" data-delay="1">
-          <div class="step-meta"><b>02</b><span>Match</span></div>
+          <div class="step-meta"><b>02</b><span data-i="rule.match">Match</span></div>
           <div class="match-row" aria-hidden="true"><i></i><i></i><i></i><i></i><b>5</b></div>
-          <h3>Match number to count</h3><p>If a connected run contains exactly that many tiles, the group clears.</p>
+          <h3 data-i="rule.matchTitle">Match number to count</h3><p data-i="rule.matchText">If a connected run contains exactly that many tiles, the group clears.</p>
         </article>
         <article class="rule-step rule-step-accent reveal" data-delay="2">
-          <div class="step-meta"><b>03</b><span>Cascade</span></div>
-          <div class="cascade-demo" aria-hidden="true"><i class="spark s1"></i><i class="spark s2"></i><i class="spark s3"></i><strong>×8</strong><span>CHAIN</span></div>
-          <h3>Let gravity do the rest</h3><p>New groups form as the board settles, turning one precise drop into a cascade.</p>
+          <div class="step-meta"><b>03</b><span data-i="rule.cascade">Cascade</span></div>
+          <div class="cascade-demo" aria-hidden="true"><i class="spark s1"></i><i class="spark s2"></i><i class="spark s3"></i><strong>×8</strong><span data-i="rule.chain">CHAIN</span></div>
+          <h3 data-i="rule.cascadeTitle">Let gravity do the rest</h3><p data-i="rule.cascadeText">New groups form as the board settles, turning one precise drop into a cascade.</p>
         </article>
       </div>
     </section>
 
     <section class="worlds-section" id="worlds" aria-labelledby="worlds-title">
       <div class="worlds-copy reveal">
-        <div class="eyebrow"><span></span> Reactive themes</div>
-        <h2 id="worlds-title">The board doesn’t just change color.<br><em>It performs.</em></h2>
-        <p class="worlds-intro">Every premium theme has its own tiles, atmosphere, and event-driven effects—from a streaking fireball to a dancing plush bear.</p>
-        <div class="world-tabs" role="tablist" aria-label="Choose a theme">
-          <button class="world-tab is-active" type="button" role="tab" aria-selected="true" data-src="/assets/screens/magma-fireball.jpg" data-accent="#ff8754" data-name="Magma" data-kicker="Heat rises with every move" data-copy="Build momentum and the cavern answers with a full-screen fireball."><span>01</span>Magma</button>
-          <button class="world-tab" type="button" role="tab" aria-selected="false" data-src="/assets/screens/plush-victory.jpg" data-accent="#ff9ab8" data-name="Plush" data-kicker="Soft edges, joyful finish" data-copy="Warm fabric tiles, playful landings, and a tiny bear who celebrates your win."><span>02</span>Plush</button>
-          <button class="world-tab" type="button" role="tab" aria-selected="false" data-src="/assets/screens/genesis-beam.jpg" data-accent="#a988ff" data-name="Genesis" data-kicker="A world made of light" data-copy="Crystal tiles and evolving beams make every cascade feel otherworldly."><span>03</span>Genesis</button>
-          <button class="world-tab" type="button" role="tab" aria-selected="false" data-src="/assets/screens/midnight-cat.jpg" data-accent="#f2b45f" data-name="Midnight Cat" data-kicker="Someone is watching" data-copy="Play beneath a silver moon while a curious black cat wanders across the board."><span>04</span>Midnight Cat</button>
-          <button class="world-tab" type="button" role="tab" aria-selected="false" data-src="/assets/screens/tidelight.jpg" data-accent="#4fd9ff" data-name="Tidelight" data-kicker="Quiet currents, deep glow" data-copy="Ancient ruins, drifting bubbles, and rays of water-filtered light respond to play."><span>05</span>Tidelight</button>
-          <button class="world-tab" type="button" role="tab" aria-selected="false" data-src="/assets/screens/evergarden-bloom.jpg" data-accent="#b6da70" data-name="Evergarden" data-kicker="A garden that grows with you" data-copy="Leaves drift, a hummingbird visits, and flowers open as the game unfolds."><span>06</span>Evergarden</button>
+        <div class="eyebrow"><span></span> <span data-i="worlds.eyebrow">Reactive themes</span></div>
+        <h2 id="worlds-title" data-i-html="worlds.titleHtml">The board doesn’t just change color.<br><em>It performs.</em></h2>
+        <p class="worlds-intro" data-i="worlds.intro">Every premium theme has its own tiles, atmosphere, and event-driven effects—from a streaking fireball to a dancing plush bear.</p>
+        <div class="world-tabs" role="tablist" aria-label="Choose a theme" data-i-attr="aria-label:worlds.choose">
+          <button class="world-tab is-active" type="button" role="tab" aria-selected="true" data-src="/assets/screens/magma-fireball.jpg" data-accent="#ff8754" data-i-attr="data-kicker:worlds.magmaKicker;data-copy:worlds.magmaCopy" data-name="Magma" data-kicker="Heat rises with every move" data-copy="Build momentum and the cavern answers with a full-screen fireball."><span>01</span>Magma</button>
+          <button class="world-tab" type="button" role="tab" aria-selected="false" data-src="/assets/screens/plush-victory.jpg" data-accent="#ff9ab8" data-i-attr="data-kicker:worlds.plushKicker;data-copy:worlds.plushCopy" data-name="Plush" data-kicker="Soft edges, joyful finish" data-copy="Warm fabric tiles, playful landings, and a tiny bear who celebrates your win."><span>02</span>Plush</button>
+          <button class="world-tab" type="button" role="tab" aria-selected="false" data-src="/assets/screens/genesis-beam.jpg" data-accent="#a988ff" data-i-attr="data-kicker:worlds.genesisKicker;data-copy:worlds.genesisCopy" data-name="Genesis" data-kicker="A world made of light" data-copy="Crystal tiles and evolving beams make every cascade feel otherworldly."><span>03</span>Genesis</button>
+          <button class="world-tab" type="button" role="tab" aria-selected="false" data-src="/assets/screens/midnight-cat.jpg" data-accent="#f2b45f" data-i-attr="data-kicker:worlds.midnightKicker;data-copy:worlds.midnightCopy" data-name="Midnight Cat" data-kicker="Someone is watching" data-copy="Play beneath a silver moon while a curious black cat wanders across the board."><span>04</span>Midnight Cat</button>
+          <button class="world-tab" type="button" role="tab" aria-selected="false" data-src="/assets/screens/tidelight.jpg" data-accent="#4fd9ff" data-i-attr="data-kicker:worlds.tidelightKicker;data-copy:worlds.tidelightCopy" data-name="Tidelight" data-kicker="Quiet currents, deep glow" data-copy="Ancient ruins, drifting bubbles, and rays of water-filtered light respond to play."><span>05</span>Tidelight</button>
+          <button class="world-tab" type="button" role="tab" aria-selected="false" data-src="/assets/screens/evergarden-bloom.jpg" data-accent="#b6da70" data-i-attr="data-kicker:worlds.evergardenKicker;data-copy:worlds.evergardenCopy" data-name="Evergarden" data-kicker="A garden that grows with you" data-copy="Leaves drift, a hummingbird visits, and flowers open as the game unfolds."><span>06</span>Evergarden</button>
         </div>
       </div>
       <div class="world-stage reveal" data-world-stage data-delay="1">
@@ -110,46 +117,46 @@
     </section>
 
     <section class="modes-section section-shell" id="modes" aria-labelledby="modes-title">
-      <div class="section-heading center reveal"><div class="eyebrow"><span></span> Play your way</div><h2 id="modes-title">One elegant rule.<br>Four distinct rhythms.</h2></div>
+      <div class="section-heading center reveal"><div class="eyebrow"><span></span> <span data-i="modes.eyebrow">Play your way</span></div><h2 id="modes-title" data-i-html="modes.titleHtml">One elegant rule.<br>Four distinct rhythms.</h2></div>
       <div class="modes-layout">
         <div class="mode-grid">
-          <article class="mode-card reveal"><div class="mode-icon flame" aria-hidden="true">◒</div><span>Every day</span><h3>Daily Challenge</h3><p>One shared puzzle. One attempt. Keep your streak alive.</p></article>
-          <article class="mode-card reveal" data-delay="1"><div class="mode-icon" aria-hidden="true">999</div><span>Handcrafted</span><h3>Levels</h3><p>Purpose-built goals that teach, surprise, and keep getting sharper.</p></article>
-          <article class="mode-card reveal"><div class="mode-icon" aria-hidden="true">∞</div><span>No finish line</span><h3>Endless</h3><p>Chase a personal best until the board finally fills.</p></article>
-          <article class="mode-card reveal" data-delay="1"><div class="mode-icon" aria-hidden="true">◌</div><span>No pressure</span><h3>Zen</h3><p>Take all the time you need. There is no score to prove.</p></article>
+          <article class="mode-card reveal"><div class="mode-icon flame" aria-hidden="true">◒</div><span data-i="modes.dailyTag">Every day</span><h3 data-i="modes.daily">Daily Challenge</h3><p data-i="modes.dailyText">One shared puzzle. One attempt. Keep your streak alive.</p></article>
+          <article class="mode-card reveal" data-delay="1"><div class="mode-icon" aria-hidden="true">999</div><span data-i="modes.levelsTag">Handcrafted</span><h3 data-i="modes.levels">Levels</h3><p data-i="modes.levelsText">Purpose-built goals that teach, surprise, and keep getting sharper.</p></article>
+          <article class="mode-card reveal"><div class="mode-icon" aria-hidden="true">∞</div><span data-i="modes.endlessTag">No finish line</span><h3 data-i="modes.endless">Endless</h3><p data-i="modes.endlessText">Chase a personal best until the board finally fills.</p></article>
+          <article class="mode-card reveal" data-delay="1"><div class="mode-icon" aria-hidden="true">◌</div><span data-i="modes.zenTag">No pressure</span><h3 data-i="modes.zen">Zen</h3><p data-i="modes.zenText">Take all the time you need. There is no score to prove.</p></article>
         </div>
         <div class="preview-card reveal" data-delay="2">
-          <div class="preview-copy"><span>28 seconds of Countdrop</span><h3>See the cascade.</h3><p>Real gameplay, living themes, and the moments that make every drop feel different.</p></div>
-          <div class="video-phone"><video muted loop playsinline preload="metadata" poster="/assets/screens/genesis-beam.jpg" aria-label="Countdrop gameplay preview"><source src="/assets/video/countdrop-preview.mp4" type="video/mp4"></video></div>
+          <div class="preview-copy"><span data-i="preview.tag">28 seconds of Countdrop</span><h3 data-i="preview.title">See the cascade.</h3><p data-i="preview.text">Real gameplay, living themes, and the moments that make every drop feel different.</p></div>
+          <div class="video-phone"><video muted loop playsinline preload="metadata" poster="/assets/screens/genesis-beam.jpg" aria-label="Countdrop gameplay preview" data-i-attr="aria-label:preview.video"><source src="/assets/video/countdrop-preview.mp4" type="video/mp4"></video></div>
         </div>
       </div>
     </section>
 
     <section class="details-section section-shell" aria-labelledby="details-title">
       <div class="details-panel reveal">
-        <div><div class="eyebrow"><span></span> Thoughtfully made</div><h2 id="details-title">Nothing between you<br>and the next good move.</h2></div>
+        <div><div class="eyebrow"><span></span> <span data-i="details.eyebrow">Thoughtfully made</span></div><h2 id="details-title" data-i-html="details.titleHtml">Nothing between you<br>and the next good move.</h2></div>
         <div class="detail-list">
-          <article><b>01</b><h3>No advertising</h3><p>Every screen is built for the game, never for an ad slot.</p></article>
-          <article><b>02</b><h3>Designed for one hand</h3><p>Portrait play, quick sessions, and clear feedback on every action.</p></article>
-          <article><b>03</b><h3>Your progress follows</h3><p>iCloud progress and Game Center achievements keep the journey connected.</p></article>
-          <article><b>04</b><h3>Fair by design</h3><p>Optional one-time theme purchases are cosmetic and never change the rules.</p></article>
+          <article><b>01</b><h3 data-i="details.adsTitle">No advertising</h3><p data-i="details.adsText">Every screen is built for the game, never for an ad slot.</p></article>
+          <article><b>02</b><h3 data-i="details.handTitle">Designed for one hand</h3><p data-i="details.handText">Portrait play, quick sessions, and clear feedback on every action.</p></article>
+          <article><b>03</b><h3 data-i="details.syncTitle">Your progress follows</h3><p data-i="details.syncText">iCloud progress and Game Center achievements keep the journey connected.</p></article>
+          <article><b>04</b><h3 data-i="details.fairTitle">Fair by design</h3><p data-i="details.fairText">Optional one-time theme purchases are cosmetic and never change the rules.</p></article>
         </div>
       </div>
     </section>
 
     <section class="final-cta section-shell reveal" aria-labelledby="cta-title">
       <div class="cta-glow" aria-hidden="true"></div><div class="cta-tile tile-seven" aria-hidden="true">7</div><div class="cta-tile tile-three" aria-hidden="true">3</div>
-      <p>Ready when you are.</p><h2 id="cta-title">Make one move.<br><span>Watch it travel.</span></h2>
-      <a class="app-store-button light" href="https://apps.apple.com/app/id6799628531" target="_blank" rel="noopener"><span class="apple" aria-hidden="true"></span><span><small>Download on the</small><strong>App Store</strong></span></a>
-      <small class="cta-note">Free to download · No ads · iPhone</small>
+      <p data-i="cta.kicker">Ready when you are.</p><h2 id="cta-title" data-i-html="cta.titleHtml">Make one move.<br><span>Watch it travel.</span></h2>
+      <a class="app-store-button light" href="https://apps.apple.com/app/id6799628531" target="_blank" rel="noopener"><span class="apple" aria-hidden="true"></span><span><small data-i="badge.small">Download on the</small><strong data-i="badge.big">App Store</strong></span></a>
+      <small class="cta-note" data-i="cta.note">Free to download · No ads · iPhone</small>
     </section>
   </main>
 
   <footer class="site-footer">
-    <a class="brand footer-brand" href="/" aria-label="Countdrop home"><span class="brand-mark" aria-hidden="true"><i>3</i><b></b><em></em></span><span>Countdrop</span></a>
-    <p>Drop. Match. Cascade.</p>
-    <nav aria-label="Footer navigation"><a href="/support/">Support</a><a href="/privacy/">Privacy</a><a href="/support/#contact">Contact</a></nav>
-        <small>© <span data-year>2026</span> Sunimori. All rights reserved.</small>
+    <a class="brand footer-brand" href="/" aria-label="Countdrop home" data-i-attr="aria-label:brand.home"><span class="brand-mark" aria-hidden="true"><i>3</i><b></b><em></em></span><span>Countdrop</span></a>
+    <p data-i="footer.tagline">Drop. Match. Cascade.</p>
+    <nav aria-label="Footer navigation" data-i-attr="aria-label:nav.footer"><a href="/support/" data-i="nav.support">Support</a><a href="/privacy/" data-i="nav.privacy">Privacy</a><a href="/support/#contact" data-i="nav.contact">Contact</a></nav>
+        <small>© <span data-year>2026</span> Sunimori. <span data-i="footer.rights">All rights reserved.</span></small>
   </footer>
 </body>
 </html>

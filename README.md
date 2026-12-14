@@ -9,7 +9,8 @@ support/index.html     support + FAQ → countdrop.com/support/ (App Store suppo
 privacy/index.html     privacy policy→ countdrop.com/privacy/ (App Store privacy URL, required)
 race/index.html        Universal Link fallback for shared Daily Challenge races
 assets/site.css        shared visual system and responsive layout
-assets/site.js         reveal motion and the interactive theme showcase
+assets/site.js         reveal motion, the theme showcase, and the language switcher
+assets/i18n.js         page copy in the 12 Sunimori languages (window.SITE_LANGS)
 assets/screens/        current English in-game captures, resized for the web
 assets/video/          compressed, muted web version of the App Store preview
 assets/og-countdrop.jpg 1200×630 social sharing card built from current gameplay
@@ -52,6 +53,17 @@ curl -s https://app-site-association.cdn-apple.com/a/v1/countdrop.com
 the app removes, what we can and cannot read. When save or sync behaviour
 changes in the game, these change with it. Both pages were wrong for one release
 because that did not happen.
+
+**Languages.** Every page has the shared Sunimori language menu (English, 简体中文,
+繁體中文, 日本語, 한국어, Español, Français, Deutsch, Português (Brasil), Italiano,
+Русский, العربية). English stays in the HTML, so the site works without JavaScript
+and search engines index English; `assets/site.js` swaps in strings from
+`assets/i18n.js` through `data-i` (text), `data-i-html` (inline HTML) and
+`data-i-attr` (attributes, e.g. `content:home.description`). The language comes
+from `?lang=`, then from the visitor's own earlier pick (localStorage), otherwise
+English — never from the browser language. When you change English copy, change
+the `en` entry and the 11 translations in `i18n.js` too (a factual change to
+support or privacy applies to all 12), and bump the `?v=` on the script tags.
 
 ## Why this shape
 
